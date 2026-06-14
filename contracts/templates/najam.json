@@ -1,0 +1,804 @@
+{
+  "id": "najam",
+  "version": "0.1.0",
+  "title": "Ugovor o najmu stambene nekretnine",
+  "subtitle": "SimPacTicus — Radna verzija v0.1 · ⚠️ NACRT — Za pravnu provjeru i doradu",
+  "kind": "full",
+  "locale": "hr-HR",
+  "status": "draft",
+  "provider": {
+    "platform": "SimPacTicus",
+    "company": "TeraOmina d.o.o.",
+    "website": "sympacticus.hr"
+  },
+  "articles": [
+    {
+      "id": "preambula",
+      "number": null,
+      "title": "Preambula",
+      "paragraphs": [
+        "Ovaj ugovor sklopljen je putem platforme SimPacTicus, proizvoda tvrtke TeraOmina d.o.o., između stranaka navedenih u Člancima 1. i 2., na temelju zajednički popunjenog upitnika i uz elektroničku verifikaciju identiteta obje strane putem sustava e-Građani/NIAS.",
+        "Ugovor je generiran automatski iz odgovora stranaka te predstavlja njihovu zajedničku i slobodnu volju.",
+        "Referentni broj ugovora: {{contractRefNumber}}",
+        "Datum i vrijeme generiranja: {{generatedAt}}",
+        "Verzija upitnika: {{questionnaireVersion}}",
+        "Hash dokumenta: {{documentHash}}"
+      ]
+    },
+    {
+      "id": "izjava-jamstva",
+      "number": null,
+      "title": "Izjava o jamstvima",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "izjava-strana-a",
+          "number": null,
+          "title": "Izjava Strane A (Iznajmljivač/Vlasnik)",
+          "paragraphs": [
+            "Ja, {{partyAName}}, OIB: {{partyAOib}}, verificiran/a putem sustava e-Građani u {{partyAVerifiedAt}}, ovime izjavljujem i jamčim da:"
+          ],
+          "subsections": [
+            {
+              "id": "izjava-a-1",
+              "number": "1",
+              "title": "Vlasništvo / Ovlaštenje",
+              "paragraphs": [
+                "Ja sam vlasnik/suvlasnik nekretnine opisane u Članku 3. ovog ugovora, što je potvrđeno priloženim vlasničkim listom (Prilog I.).",
+                "ILI: Ovlašten/a sam zastupati vlasnika temeljem priložene punomoći (Prilog I.)."
+              ]
+            },
+            {
+              "id": "izjava-a-2",
+              "number": "2",
+              "title": "Točnost podataka o nekretnini",
+              "paragraphs": [
+                "Sve informacije unesene u profil nekretnine (kvadratura, broj prostorija, priključci, oprema, godina gradnje, energetski razred) su točne i potpune prema mom najboljem znanju na datum potpisa."
+              ]
+            },
+            {
+              "id": "izjava-a-3",
+              "number": "3",
+              "title": "Autentičnost dokumentacije",
+              "paragraphs": [
+                "Sve priložene fotografije prostorija, mjerila i dokumenti:"
+              ],
+              "items": [
+                "Prikazuju stvarno stanje nekretnine na datum unosa",
+                "Nisu digitalno modificirane na bilo koji način",
+                "Stanje mjerila odgovara stvarnom stanju na datum {{objectRegisteredAt}}"
+              ]
+            },
+            {
+              "id": "izjava-a-4",
+              "number": "4",
+              "title": "Pravna urednost nekretnine",
+              "items": [
+                "Nekretnina je legalno izgrađena i etažirana",
+                "Na nekretnini ne postoje pravne zapreke za najam (ovrha, zalog, spor koji bi onemogućio korištenje)",
+                "Svi komunalni priključci su aktivni i uredni",
+                "Nekretnina je slobodna od osobnih stvari vlasnika, osim stavki eksplicitno navedenih u Prilogu IV."
+              ]
+            },
+            {
+              "id": "izjava-a-5",
+              "number": "5",
+              "title": "Identitet",
+              "paragraphs": [
+                "Potvrđujem da sam osoba koja se identificirala putem sustava e-Građani i da nitko drugi nije koristio moje podatke za ovu radnju."
+              ]
+            },
+            {
+              "id": "izjava-a-6",
+              "number": "6",
+              "title": "Odgovornost za lažnu izjavu",
+              "paragraphs": [
+                "Svjestan/svjesna sam da lažna izjava u ovom dokumentu može rezultirati:"
+              ],
+              "items": [
+                "Trenutnim raskidom ugovora bez otkaznog roka",
+                "Zahtjevom za naknadu štete",
+                "Kaznenom prijavom za prijevaru"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "izjava-strana-b",
+          "number": null,
+          "title": "Izjava Strane B (Podstanar/Korisnik)",
+          "paragraphs": [
+            "Ja, {{partyBName}}, OIB: {{partyBOib}}, verificiran/a putem sustava e-Građani u {{partyBVerifiedAt}}, ovime izjavljujem i jamčim da:"
+          ],
+          "subsections": [
+            {
+              "id": "izjava-b-1",
+              "number": "1",
+              "title": "Identitet",
+              "items": [
+                "Ja sam osoba koja se identificirala putem sustava e-Građani",
+                "Svi osobni podaci koje sam unio/unijela su točni i potpuni",
+                "Nitko drugi nije koristio moje podatke za ovu radnju"
+              ]
+            },
+            {
+              "id": "izjava-b-2",
+              "number": "2",
+              "title": "Identifikacija nekretnine",
+              "paragraphs": [
+                "Potvrđujem da sam pregledao/pregledala sve dostupne informacije o nekretnini na adresi {{propertyAddress}}, uključujući fotografije, stanje mjerila i katastarske podatke, te da se radi o nekretnini za koju sam dogovorio/dogovorila najam sa Stranom A."
+              ]
+            },
+            {
+              "id": "izjava-b-3",
+              "number": "3",
+              "title": "Točnost osobnih podataka",
+              "items": [
+                "Adresa mog trenutnog prebivališta/boravišta je točna",
+                "Kontakt podaci (email, telefon) su moji i aktivni",
+                "Broj osoba koje će stanovati: {{occupantsCount}}"
+              ]
+            },
+            {
+              "id": "izjava-b-4",
+              "number": "4",
+              "title": "Namjena korištenja",
+              "paragraphs": [
+                "Nekretninu namjeravam koristiti isključivo u stambene svrhe, u skladu s uvjetima ovog ugovora."
+              ]
+            },
+            {
+              "id": "izjava-b-5",
+              "number": "5",
+              "title": "Financijska sposobnost",
+              "paragraphs": [
+                "Svjestan/svjesna sam financijskih obveza koje preuzimam ovim ugovorom."
+              ]
+            },
+            {
+              "id": "izjava-b-6",
+              "number": "6",
+              "title": "Odgovornost za lažnu izjavu",
+              "paragraphs": [
+                "Svjestan/svjesna sam da lažna izjava može rezultirati trenutnim raskidom ugovora, gubitkom jamčevine i kaznenom prijavom."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-1",
+      "number": 1,
+      "title": "Strana A (Iznajmljivač)",
+      "paragraphs": [
+        "Tip: {{partyAType}}",
+        "Ime i prezime / Naziv: {{partyAName}}",
+        "OIB: {{partyAOib}}",
+        "MBS (ako pravna osoba): {{partyAMbs}}",
+        "Adresa prebivališta/sjedišta: {{partyAAddress}}",
+        "Kontakt email: {{partyAEmail}}",
+        "Kontakt telefon: {{partyAPhone}}",
+        "Odgovorna osoba (ako pravna osoba): {{partyAContactPerson}}",
+        "Funkcija: {{partyAContactRole}}"
+      ]
+    },
+    {
+      "id": "clanak-2",
+      "number": 2,
+      "title": "Strana B (Podstanar/Korisnik)",
+      "paragraphs": [
+        "Tip: {{partyBType}}",
+        "Ime i prezime / Naziv: {{partyBName}}",
+        "OIB: {{partyBOib}}",
+        "MBS (ako pravna osoba): {{partyBMbs}}",
+        "Adresa trenutnog prebivališta: {{partyBAddress}}",
+        "Kontakt email: {{partyBEmail}}",
+        "Kontakt telefon: {{partyBPhone}}",
+        "Odgovorna osoba (ako pravna osoba): {{partyBContactPerson}}",
+        "Broj osoba koje će stanovati: {{occupantsCount}}",
+        "Razlog najma (ako < 30 dana): {{shortTermReason}}"
+      ]
+    },
+    {
+      "id": "clanak-3",
+      "number": 3,
+      "title": "Predmet ugovora (Nekretnina)",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-3-1",
+          "number": "3.1",
+          "title": "Identifikacija nekretnine",
+          "paragraphs": [
+            "Adresa: {{propertyAddress}}",
+            "Katastarska općina: {{cadastralMunicipality}}",
+            "Katastarska čestica: {{cadastralPlot}}",
+            "Kat: {{floor}}",
+            "Pozicija: {{positionInBuilding}}"
+          ]
+        },
+        {
+          "id": "clanak-3-2",
+          "number": "3.2",
+          "title": "Fizičke karakteristike",
+          "paragraphs": [
+            "Ukupna kvadratura: {{totalArea}} m²",
+            "Neto stambena površina: {{netLivingArea}} m²",
+            "Tip stana: {{apartmentType}}",
+            "Popis prostorija: {{roomsTable}}",
+            "Napomena: „Soba“ prema definiciji SimPacTicusa jest prostorija s prirodnim svjetlom, min. 8 m² i vratima. Dnevni boravak i kuhinja nisu „sobe“ bez obzira na veličinu. Stranke su prihvatile ovu definiciju potpisom Uvjeta korištenja platforme."
+          ]
+        },
+        {
+          "id": "clanak-3-3",
+          "number": "3.3",
+          "title": "Priključci i infrastruktura",
+          "paragraphs": [
+            "Električna energija (HEP): {{utilityElectricity}}",
+            "Vodoopskrba: {{utilityWater}}",
+            "Plin: {{utilityGas}}",
+            "Centralno grijanje: {{utilityHeating}}",
+            "Internet: {{utilityInternet}}",
+            "Lift u zgradi: {{utilityElevator}}"
+          ]
+        },
+        {
+          "id": "clanak-3-4",
+          "number": "3.4",
+          "title": "Dodatni prostori",
+          "paragraphs": [
+            "Parking: {{parkingIncluded}} — mjesto: {{parkingSpot}}",
+            "Podrum/Ostava: {{storageIncluded}}",
+            "Balkon/Terasa: {{balconyIncluded}} — površina: {{balconyArea}} m²"
+          ]
+        },
+        {
+          "id": "clanak-3-5",
+          "number": "3.5",
+          "title": "Tehnički podaci",
+          "paragraphs": [
+            "Godina gradnje: {{yearBuilt}}",
+            "Zadnja renovacija: {{lastRenovationYear}} — {{lastRenovationDetails}}",
+            "Energetski razred: {{energyClass}}",
+            "Tip grijanja: {{heatingType}}"
+          ]
+        },
+        {
+          "id": "clanak-3-6",
+          "number": "3.6",
+          "title": "Stanje mjerila pri useljenju",
+          "paragraphs": [
+            "Struja — serijski broj: {{meterElectricSerial}}, stanje: {{meterElectricReading}} kWh, datum: {{meterElectricDate}}",
+            "Voda — serijski broj: {{meterWaterSerial}}, stanje: {{meterWaterReading}} m³, datum: {{meterWaterDate}}",
+            "Plin — serijski broj: {{meterGasSerial}}, stanje: {{meterGasReading}} m³, datum: {{meterGasDate}}",
+            "Fotografije mjerila pohranjene kao Prilog II."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-4",
+      "number": 4,
+      "title": "Trajanje najma",
+      "paragraphs": [
+        "Tip ugovora: {{leaseType}}",
+        "Datum početka: {{leaseStart}}",
+        "Datum završetka: {{leaseEnd}}",
+        "Trajanje: {{leaseDuration}}",
+        "Za ugovore kraće od 12 mjeseci: Stranke su upoznate da ugovori kraći od 12 mjeseci ne ostvaruju poreznu olakšicu na prihod od najma."
+      ]
+    },
+    {
+      "id": "clanak-5",
+      "number": 5,
+      "title": "Financije",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-5-1",
+          "number": "5.1",
+          "title": "Stanarina",
+          "paragraphs": [
+            "Iznos: {{rentAmount}} EUR mjesečno",
+            "Tip: {{rentType}}",
+            "Osnova promjene: {{rentChangeBasis}}",
+            "Maksimalni postotak promjene: {{rentChangeMaxPercent}}% godišnje",
+            "Najraniji datum prve promjene: {{rentChangeEarliestDate}}",
+            "Rok najave promjene: {{rentChangeNoticeDays}} dana unaprijed"
+          ]
+        },
+        {
+          "id": "clanak-5-2",
+          "number": "5.2",
+          "title": "Rok plaćanja",
+          "paragraphs": [
+            "Plaća se do {{paymentDueDay}}. u mjesecu za tekući mjesec.",
+            "Grace period: {{gracePeriodDays}} dana bez posljedica.",
+            "Nakon grace perioda: automatska formalna opomena putem platforme. Nakon {{terminationAfterNoticeDays}} dana od opomene: pravo na raskid ugovora aktivirano."
+          ]
+        },
+        {
+          "id": "clanak-5-3",
+          "number": "5.3",
+          "title": "Što je uključeno u stanarinu",
+          "paragraphs": [
+            "Električna energija: {{includedElectricity}}",
+            "Voda: {{includedWater}}",
+            "Plin: {{includedGas}}",
+            "Centralno grijanje: {{includedHeating}}",
+            "Internet: {{includedInternet}}",
+            "Pričuva zgrade: {{includedBuildingFee}}",
+            "Odvoz smeća: {{includedWaste}}",
+            "Što nije označeno — podstanar plaća zasebno temeljem originalnih računa (HUB3A) putem platforme."
+          ]
+        },
+        {
+          "id": "clanak-5-4",
+          "number": "5.4",
+          "title": "Način plaćanja",
+          "paragraphs": [
+            "Sva plaćanja odvijaju se ISKLJUČIVO putem platforme SimPacTicus.",
+            "Dostupni kanali: Apple Pay / Google Pay / Revolut / Aircash / Keks Pay / Bankovni transfer",
+            "Plaćanje izvan platforme nema dokaznu vrijednost i ne smatra se izvršenom obavezom prema ovom ugovoru."
+          ]
+        },
+        {
+          "id": "clanak-5-5",
+          "number": "5.5",
+          "title": "Jamčevina",
+          "paragraphs": [
+            "Iznos: {{depositAmount}} EUR (minimum 1 EUR, obavezno)",
+            "Uplata: {{depositDueDate}}",
+            "Pohrana: Escrow račun platforme SimPacTicus",
+            "Sve uredno pri iseljenju → 100% povrat u roku {{depositReturnDays}} dana od iseljenja",
+            "Dokumentirana šteta → odbitak, ostatak podstanaru",
+            "Spor → mediator SimPacTicus pregledava fotografijsku dokumentaciju"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-6",
+      "number": 6,
+      "title": "Inventar i oprema",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-6-1",
+          "number": "6.1",
+          "title": "Što je uključeno u najam",
+          "paragraphs": [
+            "Puni popis u Prilogu III. Sve što je navedeno u Prilogu III. (inventar) dio je najma i podstanar ga može slobodno koristiti u svrsi za koju je namijenjeno."
+          ]
+        },
+        {
+          "id": "clanak-6-2",
+          "number": "6.2",
+          "title": "Posebne stavke",
+          "paragraphs": [
+            "Sljedeće stavke nalaze se u nekretnini ali NISU dio najma: {{excludedItems}}",
+            "Sve što nije navedeno kao izuzetak = dio najma = podstanar može slobodno koristiti."
+          ]
+        },
+        {
+          "id": "clanak-6-3",
+          "number": "6.3",
+          "title": "Osobne stvari vlasnika",
+          "paragraphs": [
+            "Vlasnik jamči da su sve njegove osobne stvari uklonjene iz nekretnine na dan useljenja, osim stavki navedenih u točki 6.2."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-7",
+      "number": 7,
+      "title": "Pravila korištenja",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-7-1",
+          "number": "7.1",
+          "title": "Gosti i posjete",
+          "paragraphs": ["{{guestsPolicy}}"]
+        },
+        {
+          "id": "clanak-7-2",
+          "number": "7.2",
+          "title": "Ključevi",
+          "paragraphs": [
+            "Kopija ključa: {{keyCopyPolicy}}",
+            "Davanje ključa trećoj osobi: {{keyThirdPartyPolicy}}"
+          ]
+        },
+        {
+          "id": "clanak-7-3",
+          "number": "7.3",
+          "title": "Korištenje od strane trećih osoba",
+          "paragraphs": ["{{thirdPartyUsePolicy}}"]
+        },
+        {
+          "id": "clanak-7-4",
+          "number": "7.4",
+          "title": "Kućni ljubimci",
+          "paragraphs": ["{{petsPolicy}}"]
+        },
+        {
+          "id": "clanak-7-5",
+          "number": "7.5",
+          "title": "Pušenje",
+          "paragraphs": ["{{smokingPolicy}}"]
+        },
+        {
+          "id": "clanak-7-6",
+          "number": "7.6",
+          "title": "Podnajam",
+          "paragraphs": ["{{subleasePolicy}}"]
+        },
+        {
+          "id": "clanak-7-7",
+          "number": "7.7",
+          "title": "Modificiranje stana",
+          "paragraphs": [
+            "Bušenje zidova: {{drillingPolicy}}",
+            "Veće izmjene (klima, police, itd.): isključivo uz pisanu suglasnost vlasnika putem platforme."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-8",
+      "number": 8,
+      "title": "Održavanje i kvarovi",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-8-1",
+          "number": "8.1",
+          "title": "Matrica odgovornosti",
+          "paragraphs": [
+            "Vlasnik je odgovoran za:"
+          ],
+          "items": [
+            "Kvarove nastale normalnim habanjem i starošću",
+            "Kvarove na instalacijama (struja, voda, plin, grijanje)",
+            "Kvarove bijele tehnike starije od {{landlordApplianceAgeYears}} godina",
+            "Sve što je postojalo prije useljenja (dokumentirano primopredajnim zapisnikom)",
+            "Kvarove u prvih 30 dana od useljenja (automatski vlasnikova odgovornost)"
+          ]
+        },
+        {
+          "id": "clanak-8-1b",
+          "number": null,
+          "title": "Podstanar je odgovoran za",
+          "items": [
+            "Potrošni materijal (žarulje, baterije, sitni osigurači)",
+            "Kvarove nastale nepažnjom ili pogrešnim korištenjem",
+            "Sitno održavanje (čišćenje filtera klime, odvoda)",
+            "Štetu nastalu zbog nepravovremene prijave kvara"
+          ]
+        },
+        {
+          "id": "clanak-8-2",
+          "number": "8.2",
+          "title": "Rokovi popravka",
+          "paragraphs": [
+            "Hitno (bez struje/vode/grijanja, plin curi): 24 sata",
+            "Važno (uređaj ne radi, začepljenje): 7 dana",
+            "Manje hitno (estetsko, sitnice): 30 dana",
+            "Ako vlasnik ne reagira u hitnom roku (24 h), podstanar može angažirati verificiranog majstora, a trošak do {{emergencyRepairMaxEur}} EUR pada na teret vlasnika — uz predočenje računa kroz platformu."
+          ]
+        },
+        {
+          "id": "clanak-8-3",
+          "number": "8.3",
+          "title": "Prijava kvara",
+          "paragraphs": [
+            "Svi kvarovi prijavljuju se isključivo putem platforme SimPacTicus uz fotografiju/video dokumentaciju. Kašnjenje s prijavom koje uzrokuje veću štetu pada na teret podstanara."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-9",
+      "number": 9,
+      "title": "Primopredajni period",
+      "paragraphs": [
+        "Po useljenju, podstanar ima {{handoverPeriodDays}} dana za fotografiranje stanja stana i mjerila, bilježenje napomena o stanju zatečenom pri useljenju (oštećenja, kvarovi) i provjeru inventara (Prilog III.).",
+        "Vlasnik ima isti period za dodavanje informativnih napomena (funkcioniranje uređaja, specifičnosti stana).",
+        "Nakon {{handoverPeriodDays}} dana period se zatvara. Napomene postaju Prilog V. (Primopredajni zapisnik) i sastavni su dio ovog ugovora.",
+        "Oštećenja prijavljena u ovom periodu NISU odgovornost podstanara pri iseljenju."
+      ]
+    },
+    {
+      "id": "clanak-10",
+      "number": 10,
+      "title": "Neplanirane situacije",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-10-1",
+          "number": "10.1",
+          "title": "Viša sila",
+          "paragraphs": [
+            "U slučaju više sile (potres, požar, poplava, udar groma) koja čini stan neuseljivim: ugovor se automatski suspendira; stanarina se ne plaća za period neuseljivosti; obje strane imaju pravo raskinuti ugovor bez penala ako sanacija traje dulje od {{forceMajeureMaxDays}} dana."
+          ]
+        },
+        {
+          "id": "clanak-10-2",
+          "number": "10.2",
+          "title": "Smrt ugovorne strane",
+          "paragraphs": [
+            "Smrt podstanara: {{tenantDeathPolicy}}",
+            "Smrt vlasnika: {{landlordDeathPolicy}}"
+          ]
+        },
+        {
+          "id": "clanak-10-3",
+          "number": "10.3",
+          "title": "Financijske poteškoće podstanara",
+          "paragraphs": ["{{tenantFinancialHardshipPolicy}}"]
+        }
+      ]
+    },
+    {
+      "id": "clanak-11",
+      "number": 11,
+      "title": "Komunikacija",
+      "paragraphs": [
+        "Sva komunikacija vezana za ovaj ugovor odvija se isključivo putem platforme SimPacTicus.",
+        "Poruke: pisane, timestampane, pravno relevantne.",
+        "Pozivi: snimani uz prethodno znanje obje strane.",
+        "Zahtjev za posjet vlasnika: minimalno {{visitNoticeHours}} sati unaprijed putem platforme.",
+        "Komunikacija izvan platforme nema dokaznu vrijednost u sporovima vezanim za ovaj ugovor.",
+        "Hitni slučajevi (plin, poplava, požar): vlasnik može doći bez najave uz obavijest istovremeno s dolaskom."
+      ]
+    },
+    {
+      "id": "clanak-12",
+      "number": 12,
+      "title": "Fotografska dokumentacija",
+      "paragraphs": [
+        "Uz ovaj ugovor priložena su četiri seta fotografija:",
+        "Prilog IIa — Fotografije vlasnika prije useljenja",
+        "Prilog IIb — Fotografije podstanara pri useljenju",
+        "Prilog IIc — Fotografije podstanara pri iseljenju",
+        "Prilog IId — Fotografije vlasnika nakon iseljenja",
+        "Svaka fotografija sadrži timestamp, hash i vezana je za ovaj ugovor. Koriste se kao primarni dokaz u slučaju spora oko stanja nekretnine."
+      ]
+    },
+    {
+      "id": "clanak-13",
+      "number": 13,
+      "title": "Završetak i prekid ugovora",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-13-1",
+          "number": "13.1",
+          "title": "Prirodni završetak",
+          "paragraphs": [
+            "Pri isteku ugovora aktivira se proces: (1) fotografiranje stana pri iseljenju (Prilog IIc, IId), (2) provjera inventara (Prilog III.), (3) obračun mjerila, (4) obračun jamčevine (rok: {{depositReturnDays}} dana), (5) razrješnica — automatski generirana.",
+            "Stranke potvrđuju da na dan {{clearanceDate}} nemaju jedna prema drugoj nikakvih financijskih ili drugih potraživanja vezanih za ovaj ugovor."
+          ]
+        },
+        {
+          "id": "clanak-13-2",
+          "number": "13.2",
+          "title": "Sporazumni raskid",
+          "paragraphs": [
+            "Obje strane mogu sporazumno raskinuti ugovor u bilo kojem trenutku bez penala, uz dogovoreni datum iseljenja i standardni završni proces."
+          ]
+        },
+        {
+          "id": "clanak-13-3",
+          "number": "13.3",
+          "title": "Raskid od strane vlasnika",
+          "paragraphs": [
+            "Otkazni rok: {{landlordNoticeDays}} dana (zakonski minimum 90 dana za ugovor na neodređeno).",
+            "Razlozi za trenutni raskid BEZ otkaznog roka:"
+          ],
+          "items": [
+            "Neplaćanje stanarine > {{rentDefaultDays}} dana nakon grace perioda",
+            "Namjerno oštećenje nekretnine",
+            "Ilegalne aktivnosti u stanu",
+            "Lažna izjava u Izjavi o jamstvima",
+            "Neovlašteni podnajam"
+          ]
+        },
+        {
+          "id": "clanak-13-4",
+          "number": "13.4",
+          "title": "Raskid od strane podstanara",
+          "paragraphs": [
+            "Otkazni rok: {{tenantNoticeDays}} dana.",
+            "Razlozi za trenutni raskid BEZ otkaznog roka:"
+          ],
+          "items": [
+            "Stan nije useljiv zbog kvara koji vlasnik nije popravio u hitnom roku",
+            "Vlasnik uznemiruje podstanara (dokumentirano kroz platformu)",
+            "Lažna izjava vlasnika (npr. stan nije njegov)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-14",
+      "number": 14,
+      "title": "Tumačenje i praznine",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-14-1",
+          "number": "14.1",
+          "title": null,
+          "paragraphs": [
+            "Ovaj ugovor sastavljen je zajedničkim odgovorima obje strane putem platforme SimPacTicus."
+          ]
+        },
+        {
+          "id": "clanak-14-2",
+          "number": "14.2",
+          "title": null,
+          "paragraphs": [
+            "Za pitanja koja ugovor ne uređuje, primjenjuju se odredbe Zakona o najmu stanova i Zakona o obveznim odnosima RH, te opći uvjeti platforme SimPacTicus važeći na dan potpisa."
+          ]
+        },
+        {
+          "id": "clanak-14-3",
+          "number": "14.3",
+          "title": null,
+          "paragraphs": [
+            "Nejasne odredbe tumače se prema zajedničkoj namjeri stranaka utvrđenoj kroz odgovore u upitniku (Prilog VI. — Audit log), a ne na način koji jednostrano pogoduje samo jednoj strani."
+          ]
+        },
+        {
+          "id": "clanak-14-4",
+          "number": "14.4",
+          "title": null,
+          "paragraphs": [
+            "Buduće izmjene dogovorene putem komunikacijskog kanala platforme i obostrano potvrđene, postaju sastavni dio ovog ugovora kao Amandman."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-15",
+      "number": 15,
+      "title": "Platformska klauzula",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-15-1",
+          "number": "15.1",
+          "title": null,
+          "paragraphs": [
+            "Ovaj ugovor sklopljen je putem platforme SimPacTicus, proizvoda tvrtke TeraOmina d.o.o., koja je verificirala identitet stranaka putem sustava e-Građani i pohranila ugovor s pripadajućom dokumentacijom pod referentnim brojem {{contractRefNumber}}."
+          ]
+        },
+        {
+          "id": "clanak-15-2",
+          "number": "15.2",
+          "title": null,
+          "paragraphs": [
+            "TeraOmina d.o.o. nije stranka ovog ugovora niti preuzima odgovornost za ispunjenje obveza bilo koje strane."
+          ]
+        },
+        {
+          "id": "clanak-15-3",
+          "number": "15.3",
+          "title": null,
+          "paragraphs": [
+            "Dokumentacija ovog ugovora čuva se enkriptirano minimalno 11 godina od datuma nastanka, sukladno Zakonu o arhivskom gradivu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-16",
+      "number": 16,
+      "title": "Mjerodavno pravo",
+      "paragraphs": [
+        "Na ovaj ugovor primjenjuje se pravo Republike Hrvatske.",
+        "Za sporove između stranaka nadležan je stvarno nadležni sud prema {{jurisdictionLocation}}."
+      ]
+    },
+    {
+      "id": "potpisi",
+      "number": null,
+      "title": "Potpisi",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "potpis-strana-a",
+          "number": null,
+          "title": "Strana A — Iznajmljivač/Vlasnik",
+          "paragraphs": [
+            "Ime i prezime / Naziv: {{partyAName}}",
+            "OIB: {{partyAOib}}",
+            "Datum i vrijeme: {{partyASignedAt}}",
+            "Lokacija potpisa (IP): {{partyASignIp}}",
+            "Autentifikacija: e-Građani/NIAS razina {{partyANiasLevel}}",
+            "QES potpis — FINA certifikat",
+            "Hash potpisa: {{partyASignatureHash}}",
+            "Vremenski žig (TSP): {{partyASignatureTimestamp}}"
+          ]
+        },
+        {
+          "id": "potpis-strana-b",
+          "number": null,
+          "title": "Strana B — Podstanar/Korisnik",
+          "paragraphs": [
+            "Ime i prezime / Naziv: {{partyBName}}",
+            "OIB: {{partyBOib}}",
+            "Datum i vrijeme: {{partyBSignedAt}}",
+            "Lokacija potpisa (IP): {{partyBSignIp}}",
+            "Autentifikacija: e-Građani/NIAS razina {{partyBNiasLevel}}",
+            "QES potpis — FINA certifikat",
+            "Hash potpisa: {{partyBSignatureHash}}",
+            "Vremenski žig (TSP): {{partyBSignatureTimestamp}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prilozi",
+      "number": null,
+      "title": "Prilozi",
+      "paragraphs": [],
+      "items": [
+        "Prilog I. — Vlasnički list / Punomoć",
+        "Prilog II. — Fotografska dokumentacija (4 seta)",
+        "Prilog III. — Inventar i oprema",
+        "Prilog IV. — Posebne stavke vlasnika (izuzeci)",
+        "Prilog V. — Primopredajni zapisnik (15-dnevni period)",
+        "Prilog VI. — Audit log upitnika",
+        "Prilog VII. — Energetski certifikat"
+      ]
+    },
+    {
+      "id": "napomena-nacrt",
+      "number": null,
+      "title": "Napomena",
+      "paragraphs": [
+        "⚠️ NAPOMENA: Ovo je radna verzija v0.1 nacrta ugovora generiranog kroz platformu SimPacTicus.",
+        "Dokument je pripremljen kao polazna točka za pravnu provjeru i doradu.",
+        "Sve vrijednosti u uglatim zagradama popunjavaju se automatski iz odgovora korisnika u upitniku.",
+        "TeraOmina d.o.o. — Sva prava pridržana · SimPacTicus — sympacticus.hr",
+        "Verzija dokumenta: v0.1 — NACRT · Datum kreiranja nacrta: lipanj 2026. · Status: Za pravnu provjeru"
+      ]
+    }
+  ],
+  "variables": [
+    { "key": "contractRefNumber", "label": "Referentni broj ugovora", "type": "string", "auto": true },
+    { "key": "generatedAt", "label": "Datum generiranja", "type": "datetime", "auto": true },
+    { "key": "questionnaireVersion", "label": "Verzija upitnika", "type": "string", "auto": true },
+    { "key": "documentHash", "label": "Hash dokumenta (SHA-256)", "type": "string", "auto": true },
+    { "key": "partyAName", "label": "Strana A — ime/naziv", "type": "string", "required": true },
+    { "key": "partyAOib", "label": "Strana A — OIB", "type": "string", "required": true },
+    { "key": "partyAType", "label": "Strana A — tip subjekta", "type": "enum", "options": ["Fizička osoba", "Pravna osoba (HR)", "Strani pravni subjekt", "Ambasada/Konzulat"] },
+    { "key": "partyBName", "label": "Strana B — ime/naziv", "type": "string", "required": true },
+    { "key": "partyBOib", "label": "Strana B — OIB", "type": "string", "required": true },
+    { "key": "partyBType", "label": "Strana B — tip subjekta", "type": "enum", "options": ["Fizička osoba", "Pravna osoba (HR)", "Strani pravni subjekt", "Ambasada/Konzulat"] },
+    { "key": "propertyAddress", "label": "Adresa nekretnine", "type": "string", "required": true },
+    { "key": "rentAmount", "label": "Stanarina (EUR)", "type": "number", "required": true },
+    { "key": "depositAmount", "label": "Jamčevina (EUR)", "type": "number", "required": true },
+    { "key": "leaseStart", "label": "Početak najma", "type": "date", "required": true },
+    { "key": "leaseEnd", "label": "Kraj najma", "type": "date" }
+  ],
+  "signatureBlocks": [
+    {
+      "id": "party-a",
+      "label": "Potpis Strane A — Iznajmljivač/Vlasnik",
+      "partyRole": "landlord",
+      "description": "QES potpis putem e-Građani/NIAS i FINA certifikata."
+    },
+    {
+      "id": "party-b",
+      "label": "Potpis Strane B — Podstanar/Korisnik",
+      "partyRole": "tenant",
+      "description": "QES potpis putem e-Građani/NIAS i FINA certifikata."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "obiteljski_light",
+  "version": "1.0.0",
+  "title": "Obiteljski ugovor o stanovanju (light)",
+  "subtitle": "Light verzija — nije puni ugovor o najmu",
+  "kind": "light",
+  "locale": "hr-HR",
+  "articles": [
+    {
+      "id": "clanak-1",
+      "number": 1,
+      "title": "Uvod i predmet",
+      "paragraphs": [
+        "Ovim Obiteljskim ugovorom (light verzija) stranke uređuju osnovna pravila zajedničkog stanovanja unutar obitelji."
+      ],
+      "subsections": [
+        {
+          "id": "clanak-1-1",
+          "number": "1.1",
+          "title": "Predmet ugovora",
+          "paragraphs": [
+            "Predmet je zajedničko stanovanje i korištenje stana: {{propertyLabel}}."
+          ]
+        },
+        {
+          "id": "clanak-1-2",
+          "number": "1.2",
+          "title": "Light verzija",
+          "paragraphs": [
+            "Ovaj dokument nije puni ugovor o najmu u smislu zakonskih obveza iznajmljivanja — služi kao jasan, jednostavan sporazum o pravilima, doprinosu i zajedničkom korištenju stana."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-2",
+      "number": 2,
+      "title": "Trajanje",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-2-1",
+          "number": "2.1",
+          "title": "Početak i istek",
+          "paragraphs": [
+            "Ugovor stupa na snagu {{startsAt}} i traje do {{endsAt}}."
+          ]
+        },
+        {
+          "id": "clanak-2-2",
+          "number": "2.2",
+          "title": "Produljenje",
+          "paragraphs": [
+            "Stranke mogu produljiti trajanje pisanim dogovorom putem platforme."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-3",
+      "number": 3,
+      "title": "Doprinos troškovima",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-3-1",
+          "number": "3.1",
+          "title": "Mjesečni doprinos",
+          "paragraphs": [
+            "Dogovoreni mjesečni doprinos iznosi {{monthlyContribution}} EUR, osim ako stranke ne dogovore drukčije."
+          ]
+        },
+        {
+          "id": "clanak-3-2",
+          "number": "3.2",
+          "title": "Režije",
+          "paragraphs": [
+            "Stranke se dogovaraju o doprinosu režijama i ostalim troškovima stanovanja prema unosu u ovom ugovoru."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-4",
+      "number": 4,
+      "title": "Kućni red",
+      "paragraphs": [
+        "Stranke se obvezuju poštivati dogovorena pravila zajedničkog prostora, tišine, gostiju i održavanja stana."
+      ],
+      "subsections": [
+        {
+          "id": "clanak-4-1",
+          "number": "4.1",
+          "title": "Dogovorena pravila",
+          "paragraphs": [
+            "{{houseRules}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-5",
+      "number": 5,
+      "title": "Raskid",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-5-1",
+          "number": "5.1",
+          "title": "Otkazni rok",
+          "paragraphs": [
+            "Raskid je moguć uz obavijest druge stranke i poštivanje dogovorenog otkaznog roka od najmanje 15 dana, osim ako nije drukčije navedeno."
+          ]
+        },
+        {
+          "id": "clanak-5-2",
+          "number": "5.2",
+          "title": "Odnos prema ugovoru o najmu",
+          "paragraphs": [
+            "Raskid ovog light ugovora ne utječe na eventualni puni ugovor o najmu ako postoji između stranaka."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-6",
+      "number": 6,
+      "title": "Napomena",
+      "paragraphs": [
+        "{{notes}}"
+      ]
+    }
+  ],
+  "variables": [
+    { "key": "propertyLabel", "label": "Adresa objekta", "type": "string", "required": true, "placeholder": "Ulica i broj, grad" },
+    { "key": "startsAt", "label": "Datum početka", "type": "date", "placeholder": "—" },
+    { "key": "endsAt", "label": "Datum isteka", "type": "date", "placeholder": "neodređeno" },
+    { "key": "monthlyContribution", "label": "Mjesečni doprinos (EUR)", "type": "number", "placeholder": "nije unesen" },
+    { "key": "houseRules", "label": "Kućni red", "type": "text", "placeholder": "—" },
+    { "key": "notes", "label": "Napomena", "type": "text", "placeholder": "—" },
+    { "key": "membersList", "label": "Članovi obitelji", "type": "text", "placeholder": "—" }
+  ],
+  "signatureBlocks": [
+    {
+      "id": "landlord",
+      "label": "Potpis domaćina (light)",
+      "description": "Obiteljski ugovor sklopljen u light verziji putem SimPacTicus."
+    }
+  ]
+}

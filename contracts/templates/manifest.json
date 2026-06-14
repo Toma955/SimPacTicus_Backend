@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-06-12",
+  "templates": [
+    {
+      "id": "platform",
+      "label": "Ugovor o korištenju platforme",
+      "file": "platform.json",
+      "hasVariants": true,
+      "variantKeys": ["iznajmljivac", "korisnik", "agent"]
+    },
+    {
+      "id": "obiteljski_light",
+      "label": "Obiteljski ugovor (light)",
+      "file": "obiteljski_light.json"
+    },
+    {
+      "id": "posudba_stana",
+      "label": "Posudba stana (besplatno korištenje)",
+      "file": "posudba_stana.json"
+    },
+    {
+      "id": "cimerski",
+      "label": "Cimerski ugovor",
+      "file": "cimerski.json"
+    },
+    {
+      "id": "najam",
+      "label": "Ugovor o najmu stambene nekretnine",
+      "file": "najam.json",
+      "version": "0.1.0",
+      "status": "draft"
+    }
+  ]
+}

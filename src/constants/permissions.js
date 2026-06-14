@@ -1,0 +1,168 @@
+const PERMISSIONS = {
+  // Account
+  USERS_READ: 'users.read',
+  USERS_VERIFY_IDENTITY: 'users.verify_identity',
+  USERS_MANAGE: 'users.manage',
+
+  // Objekti
+  OBJECTS_CREATE: 'objects.create',
+  OBJECTS_READ: 'objects.read',
+  OBJECTS_VERIFY: 'objects.verify',
+  OBJECTS_MANAGE: 'objects.manage',
+
+  // Ugovori
+  CONTRACTS_CREATE: 'contracts.create',
+  CONTRACTS_READ: 'contracts.read',
+  CONTRACTS_LEGAL_REVIEW: 'contracts.legal_review',
+  CONTRACTS_MANAGE: 'contracts.manage',
+
+  // Plaćanja
+  PAYMENTS_READ: 'payments.read',
+  PAYMENTS_MANAGE: 'payments.manage',
+  ESCROW_READ: 'escrow.read',
+  ESCROW_MANAGE: 'escrow.manage',
+
+  // Support
+  SUPPORT_TICKETS: 'support.tickets',
+  SUPPORT_ACCOUNT_LIMITED: 'support.account.limited',
+
+  // Sporovi
+  DISPUTES_MEDIATE: 'disputes.mediate',
+  DISPUTES_ESCALATE: 'disputes.escalate',
+
+  // Compliance
+  COMPLIANCE_REVIEW: 'compliance.review',
+  COMPLIANCE_REPORT: 'compliance.report',
+
+  // Partneri
+  PARTNERS_MANAGE: 'partners.manage',
+
+  // Marketing
+  MARKETING_CONTENT: 'marketing.content',
+
+  // Sustav
+  SYSTEM_MONITOR: 'system.monitor',
+  SYSTEM_DEPLOY: 'system.deploy',
+  SYSTEM_ADMIN: 'system.admin',
+
+  // Mediji
+  MEDIA_UPLOAD: 'media.upload',
+  MEDIA_READ: 'media.read',
+
+  // Komunikacija
+  MESSAGES_SEND: 'messages.send',
+  MESSAGES_READ: 'messages.read',
+  CALLS_LOG: 'calls.log',
+};
+
+const { ROLES } = require('./roles');
+
+const ROLE_PERMISSIONS = {
+  [ROLES.ADMIN]: Object.values(PERMISSIONS),
+
+  [ROLES.IZNAJMLJIVAC]: [
+    PERMISSIONS.OBJECTS_CREATE,
+    PERMISSIONS.OBJECTS_READ,
+    PERMISSIONS.OBJECTS_MANAGE,
+    PERMISSIONS.CONTRACTS_CREATE,
+    PERMISSIONS.CONTRACTS_READ,
+    PERMISSIONS.PAYMENTS_READ,
+    PERMISSIONS.MEDIA_UPLOAD,
+    PERMISSIONS.MEDIA_READ,
+    PERMISSIONS.MESSAGES_SEND,
+    PERMISSIONS.MESSAGES_READ,
+    PERMISSIONS.CALLS_LOG,
+  ],
+
+  [ROLES.KORISNIK]: [
+    PERMISSIONS.CONTRACTS_READ,
+    PERMISSIONS.PAYMENTS_READ,
+    PERMISSIONS.MEDIA_UPLOAD,
+    PERMISSIONS.MEDIA_READ,
+    PERMISSIONS.MESSAGES_SEND,
+    PERMISSIONS.MESSAGES_READ,
+    PERMISSIONS.CALLS_LOG,
+  ],
+
+  [ROLES.AGENT]: [
+    PERMISSIONS.OBJECTS_READ,
+    PERMISSIONS.CONTRACTS_READ,
+    PERMISSIONS.CONTRACTS_CREATE,
+    PERMISSIONS.MEDIA_READ,
+    PERMISSIONS.MESSAGES_SEND,
+    PERMISSIONS.MESSAGES_READ,
+  ],
+
+  [ROLES.VERIFIKATOR_OBJEKATA]: [
+    PERMISSIONS.OBJECTS_READ,
+    PERMISSIONS.OBJECTS_VERIFY,
+    PERMISSIONS.MEDIA_READ,
+  ],
+
+  [ROLES.VERIFIKATOR_IDENTITETA]: [
+    PERMISSIONS.USERS_READ,
+    PERMISSIONS.USERS_VERIFY_IDENTITY,
+    PERMISSIONS.MEDIA_READ,
+  ],
+
+  [ROLES.PRAVNIK]: [
+    PERMISSIONS.CONTRACTS_READ,
+    PERMISSIONS.CONTRACTS_LEGAL_REVIEW,
+  ],
+
+  [ROLES.SUPPORT]: [
+    PERMISSIONS.SUPPORT_TICKETS,
+    PERMISSIONS.SUPPORT_ACCOUNT_LIMITED,
+    PERMISSIONS.MESSAGES_READ,
+  ],
+
+  [ROLES.MEDIATOR]: [
+    PERMISSIONS.DISPUTES_MEDIATE,
+    PERMISSIONS.DISPUTES_ESCALATE,
+    PERMISSIONS.MEDIA_READ,
+    PERMISSIONS.CONTRACTS_READ,
+  ],
+
+  [ROLES.COMPLIANCE]: [
+    PERMISSIONS.COMPLIANCE_REVIEW,
+    PERMISSIONS.COMPLIANCE_REPORT,
+    PERMISSIONS.PAYMENTS_READ,
+    PERMISSIONS.ESCROW_READ,
+  ],
+
+  [ROLES.FINANCE]: [
+    PERMISSIONS.PAYMENTS_READ,
+    PERMISSIONS.PAYMENTS_MANAGE,
+    PERMISSIONS.ESCROW_READ,
+    PERMISSIONS.ESCROW_MANAGE,
+  ],
+
+  [ROLES.PARTNER_MANAGER]: [
+    PERMISSIONS.PARTNERS_MANAGE,
+  ],
+
+  [ROLES.MARKETING]: [
+    PERMISSIONS.MARKETING_CONTENT,
+  ],
+
+  [ROLES.DEVOPS]: [
+    PERMISSIONS.SYSTEM_MONITOR,
+    PERMISSIONS.SYSTEM_DEPLOY,
+  ],
+};
+
+function getPermissionsForRole(role) {
+  return ROLE_PERMISSIONS[role] || [];
+}
+
+function roleHasPermission(role, permission) {
+  const perms = getPermissionsForRole(role);
+  return perms.includes(PERMISSIONS.SYSTEM_ADMIN) || perms.includes(permission);
+}
+
+module.exports = {
+  PERMISSIONS,
+  ROLE_PERMISSIONS,
+  getPermissionsForRole,
+  roleHasPermission,
+};

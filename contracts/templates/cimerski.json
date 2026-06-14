@@ -1,0 +1,130 @@
+{
+  "id": "cimerski",
+  "version": "1.0.0",
+  "title": "Cimerski ugovor o zajedničkom stanovanju",
+  "subtitle": "Sporazum cimera — ne zamjenjuje ugovor o najmu",
+  "kind": "light",
+  "locale": "hr-HR",
+  "articles": [
+    {
+      "id": "clanak-1",
+      "number": 1,
+      "title": "Uvod",
+      "paragraphs": [
+        "Ovim Cimerskim ugovorom stranke uređuju pravila zajedničkog stanovanja u stanu navedenom u ovom dokumentu."
+      ],
+      "subsections": [
+        {
+          "id": "clanak-1-1",
+          "number": "1.1",
+          "title": "Odnos prema ugovoru o najmu",
+          "paragraphs": [
+            "Sporazum je sklopljen između nositelja glavnog ugovora o najmu i cimera te ne zamjenjuje ugovor o najmu sa stanodavcem."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-2",
+      "number": 2,
+      "title": "Predmet",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-2-1",
+          "number": "2.1",
+          "title": "Stan",
+          "paragraphs": [
+            "Predmet je zajedničko korištenje stana: {{propertyLabel}}."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-3",
+      "number": 3,
+      "title": "Podjela troškova",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-3-1",
+          "number": "3.1",
+          "title": "Najamnina i režije",
+          "paragraphs": [
+            "Stranke se dogovaraju o podjeli najamnine, režija i ostalih troškova: {{costSplit}}."
+          ]
+        },
+        {
+          "id": "clanak-3-2",
+          "number": "3.2",
+          "title": "Rok plaćanja",
+          "paragraphs": [
+            "Svaki cimer podmiruje svoj dio troškova do {{paymentDay}}. dana u mjesecu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-4",
+      "number": 4,
+      "title": "Pravila stanovanja",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-4-1",
+          "number": "4.1",
+          "title": "Kućni red",
+          "paragraphs": [
+            "{{houseRules}}"
+          ]
+        },
+        {
+          "id": "clanak-4-2",
+          "number": "4.2",
+          "title": "Gosti i tišina",
+          "paragraphs": [
+            "Gosti se unaprijed najavljuju nositelju i ostalim cimerima. Poštuju se dogovorena pravila o tišini i korištenju zajedničkih prostorija."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-5",
+      "number": 5,
+      "title": "Trajanje i raskid",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-5-1",
+          "number": "5.1",
+          "title": "Trajanje",
+          "paragraphs": [
+            "Ugovor traje od {{startsAt}} do {{endsAt}}."
+          ]
+        },
+        {
+          "id": "clanak-5-2",
+          "number": "5.2",
+          "title": "Raskid",
+          "paragraphs": [
+            "Svaka stranka može raskinuti sporazum uz obavijest ostalim cimerima najmanje 15 dana unaprijed, osim ako nije drukčije dogovoreno."
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": [
+    { "key": "propertyLabel", "label": "Adresa stana", "type": "string", "required": true },
+    { "key": "holderName", "label": "Nositelj najma", "type": "string" },
+    { "key": "roommatesList", "label": "Cimeri", "type": "text" },
+    { "key": "costSplit", "label": "Podjela troškova", "type": "text" },
+    { "key": "paymentDay", "label": "Dan plaćanja", "type": "number" },
+    { "key": "startsAt", "label": "Datum početka", "type": "date" },
+    { "key": "endsAt", "label": "Datum isteka", "type": "date" },
+    { "key": "houseRules", "label": "Pravila stanovanja", "type": "text" }
+  ],
+  "signatureBlocks": [
+    { "id": "holder", "label": "Potpis nositelja najma" },
+    { "id": "roommates", "label": "Potpisi cimera" }
+  ]
+}

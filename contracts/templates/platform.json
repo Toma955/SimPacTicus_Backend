@@ -1,0 +1,218 @@
+{
+  "id": "platform",
+  "version": "1.0.0",
+  "kind": "platform",
+  "locale": "hr-HR",
+  "hasVariants": true,
+  "variants": {
+    "iznajmljivac": {
+      "title": "Uvjeti korištenja i Ugovor o korištenju platforme — Iznajmljivač (vlasnik)",
+      "subtitle": "Ugovor između vlasnika stana i Commensalis platforme",
+      "effectiveDate": "2026-06-01",
+      "articles": [
+        {
+          "id": "clanak-1",
+          "number": 1,
+          "title": "Predmet ugovora",
+          "paragraphs": [
+            "Ovim Ugovorom regulira se korištenje digitalne platforme Commensalis (u daljnjem tekstu: Platforma) od strane fizičke ili pravne osobe — vlasnika stana ili ovlaštenog iznajmljivača (u daljnjem tekstu: Korisnik)."
+          ],
+          "subsections": [
+            {
+              "id": "clanak-1-1",
+              "number": "1.1",
+              "title": "Opseg usluge",
+              "paragraphs": [
+                "Platforma omogućuje registraciju objekta, pripremu dokumentacije, sklapanje ugovora o najmu, vođenje financija i komunikaciju sa stanojmoprimcem u skladu s važećim propisima Republike Hrvatske."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clanak-2",
+          "number": 2,
+          "title": "Istinitost podataka",
+          "paragraphs": [],
+          "subsections": [
+            {
+              "id": "clanak-2-1",
+              "number": "2.1",
+              "title": "Jamstvo točnosti",
+              "paragraphs": [
+                "Korisnik jamči da su svi uneseni podaci o stanu, vlasništvu, brojilima, opremi i stanju objekta istiniti, potpuni i ažurni."
+              ]
+            },
+            {
+              "id": "clanak-2-2",
+              "number": "2.2",
+              "title": "Odgovornost",
+              "paragraphs": [
+                "Korisnik je odgovoran za posljedice netočnih ili nepotpunih podataka prema stanojmoprimcu, Platformi i trećim stranama."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clanak-3",
+          "number": 3,
+          "title": "Vlasništvo i ovlast",
+          "paragraphs": [
+            "Korisnik jamči da je vlasnik stana ili da djeluje na temelju valjane punomoći za sklapanje ugovora o najmu."
+          ],
+          "subsections": [
+            {
+              "id": "clanak-3-1",
+              "number": "3.1",
+              "title": "Postojeći najam",
+              "paragraphs": [
+                "Korisnik jamči da stan nije iznajmljen drugoj osobi na način koji bi spriječio sklapanje novog ugovora putem Platforme, osim ako je to na Platformi jasno naznačeno."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clanak-4",
+          "number": 4,
+          "title": "Prava i obveze Platforme",
+          "paragraphs": [
+            "Platforma pruža tehničku infrastrukturu za registraciju objekta, verifikaciju, pripremu ugovora i vođenje dokumentacije. Platforma nije stranka ugovora o najmu između Korisnika i stanojmoprimca."
+          ],
+          "subsections": [
+            {
+              "id": "clanak-4-1",
+              "number": "4.1",
+              "title": "Provjere",
+              "paragraphs": [
+                "Platforma može provoditi automatske i ručne provjere podataka te privremeno ograničiti pristup u slučaju sumnje na zlouporabu."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clanak-5",
+          "number": 5,
+          "title": "Trajanje i prihvaćanje",
+          "paragraphs": [
+            "Ugovor stupa na snagu prihvaćanjem ovih Uvjeta. Klikom na „Prihvaćam uvjete“ Korisnik potvrđuje da je pročitao, razumio i prihvatio ove Uvjete korištenja i Ugovor o korištenju platforme."
+          ]
+        }
+      ]
+    },
+    "korisnik": {
+      "title": "Uvjeti korištenja i Ugovor o korištenju platforme — Stanojmoprimac / Sustanar",
+      "subtitle": "Ugovor između stanojmoprimca (ili sustanara) i Commensalis platforme",
+      "effectiveDate": "2026-06-01",
+      "articles": [
+        {
+          "id": "clanak-1",
+          "number": 1,
+          "title": "Predmet ugovora",
+          "paragraphs": [
+            "Ovim Ugovorom regulira se korištenje Platforme Commensalis od strane stanojmoprimca ili sustanara (u daljnjem tekstu: Korisnik) koji sudjeluje u ugovoru o najmu."
+          ],
+          "subsections": [
+            {
+              "id": "clanak-1-1",
+              "number": "1.1",
+              "title": "Funkcionalnosti",
+              "paragraphs": [
+                "Platforma omogućuje pregled ugovora, plaćanja, brojila, komunikaciju sa stanodavcem i vođenje dokumentacije vezanih uz najam."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clanak-2",
+          "number": 2,
+          "title": "Uloga sustanara",
+          "paragraphs": [],
+          "subsections": [
+            {
+              "id": "clanak-2-1",
+              "number": "2.1",
+              "title": "Pristup",
+              "paragraphs": [
+                "Sustanar je korisnik Platforme koji nije nositelj glavnog ugovora o najmu, ali ima pristup određenim funkcijama u skladu s pozivom i ugovorom nositelja."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clanak-3",
+          "number": 3,
+          "title": "Odnos prema ugovoru o najmu",
+          "paragraphs": [
+            "Platforma nije stranka ugovora o najmu. Prava i obveze iz najma uređuju ugovor sklopljen između stanodavca i stanojmoprimca."
+          ]
+        },
+        {
+          "id": "clanak-4",
+          "number": 4,
+          "title": "Prihvaćanje",
+          "paragraphs": [
+            "Klikom na „Prihvaćam uvjete“ Korisnik potvrđuje da je pročitao i prihvatio ove Uvjete korištenja i Ugovor o korištenju platforme."
+          ]
+        }
+      ]
+    },
+    "agent": {
+      "title": "Uvjeti korištenja i Ugovor o korištenju platforme — Agencija / poslovni korisnik",
+      "subtitle": "Ugovor između agencije ili poslovnog subjekta i Commensalis platforme",
+      "effectiveDate": "2026-06-01",
+      "articles": [
+        {
+          "id": "clanak-1",
+          "number": 1,
+          "title": "Predmet ugovora",
+          "paragraphs": [
+            "Ovim Ugovorom regulira se korištenje digitalne platforme Commensalis od strane agencije za posredovanje u prometu nekretninama, upravitelja portfelja ili drugog registriranog poslovnog subjekta (u daljnjem tekstu: Korisnik)."
+          ],
+          "subsections": [
+            {
+              "id": "clanak-1-1",
+              "number": "1.1",
+              "title": "Poslovne funkcije",
+              "paragraphs": [
+                "Platforma omogućuje vođenje portfelja klijenata, pripremu i praćenje ugovora o najmu, komunikaciju sa strankama i dokumentaciju u skladu s važećim propisima Republike Hrvatske."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clanak-2",
+          "number": 2,
+          "title": "Ovlasti i zastupanje",
+          "paragraphs": [
+            "Korisnik jamči da djeluje u okviru registrirane djelatnosti i da ima ovlast zastupati klijente u vezi s uslugama koje pruža putem Platforme."
+          ],
+          "subsections": [
+            {
+              "id": "clanak-2-1",
+              "number": "2.1",
+              "title": "Podaci klijenata",
+              "paragraphs": [
+                "Korisnik je odgovoran za to da su svi podaci o klijentima i objektima uneseni uz valjanu suglasnost i u skladu s propisima o posredovanju i zaštiti podataka."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clanak-3",
+          "number": 3,
+          "title": "Prihvaćanje",
+          "paragraphs": [
+            "Klikom na „Prihvaćam uvjete“ Korisnik potvrđuje da je pročitao i prihvatio ove Uvjete korištenju platforme za poslovne korisnike."
+          ]
+        }
+      ]
+    }
+  },
+  "variables": [],
+  "signatureBlocks": [
+    {
+      "id": "user",
+      "label": "Digitalno ovjeren ugovor",
+      "description": "Ovaj dokument potvrđuje prihvaćanje Ugovora o korištenju platforme SimPacTicus."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "posudba_stana",
+  "version": "1.0.0",
+  "title": "Ugovor o posudbi stana (besplatno korištenje)",
+  "subtitle": "Posudba nije ugovor o najmu",
+  "kind": "light",
+  "locale": "hr-HR",
+  "articles": [
+    {
+      "id": "clanak-1",
+      "number": 1,
+      "title": "Uvod",
+      "paragraphs": [
+        "Ovim Ugovorom o posudbi stana posuditelj ustupa posudoprimcu stan na besplatno korištenje, bez naknade za najam."
+      ],
+      "subsections": [
+        {
+          "id": "clanak-1-1",
+          "number": "1.1",
+          "title": "Razlika od najma",
+          "paragraphs": [
+            "Posudba stana nije ugovor o najmu — ne postoji obveza plaćanja najamnine, već obveza vraćanja stana u dogovorenom stanju po isteku posudbe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-2",
+      "number": 2,
+      "title": "Predmet posudbe",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-2-1",
+          "number": "2.1",
+          "title": "Stan",
+          "paragraphs": [
+            "Predmet posudbe je stan: {{propertyLabel}}."
+          ]
+        },
+        {
+          "id": "clanak-2-2",
+          "number": "2.2",
+          "title": "Svrha korištenja",
+          "paragraphs": [
+            "Posudoprimac koristi stan isključivo u dogovorenu svrhu i uz poštivanje uvjeta posudbe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-3",
+      "number": 3,
+      "title": "Besplatno korištenje",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-3-1",
+          "number": "3.1",
+          "title": "Najamnina",
+          "paragraphs": [
+            "Posudoprimac ne plaća najamninu. Posudba ne stvara odnos iznajmljivača i najmoprimca u smislu propisa o najmu stanova."
+          ]
+        },
+        {
+          "id": "clanak-3-2",
+          "number": "3.2",
+          "title": "Režije i troškovi",
+          "paragraphs": [
+            "{{utilitiesNote}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-4",
+      "number": 4,
+      "title": "Obveze stranaka",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-4-1",
+          "number": "4.1",
+          "title": "Posuditelj",
+          "paragraphs": [
+            "Posuditelj ustupa stan u dogovorenom stanju i zadržava pravo pregleda uz prethodnu obavijest."
+          ]
+        },
+        {
+          "id": "clanak-4-2",
+          "number": "4.2",
+          "title": "Posudoprimac",
+          "paragraphs": [
+            "{{conditions}}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clanak-5",
+      "number": 5,
+      "title": "Trajanje i raskid",
+      "paragraphs": [],
+      "subsections": [
+        {
+          "id": "clanak-5-1",
+          "number": "5.1",
+          "title": "Trajanje",
+          "paragraphs": [
+            "Posudba traje od {{startsAt}} do {{endsAt}}."
+          ]
+        },
+        {
+          "id": "clanak-5-2",
+          "number": "5.2",
+          "title": "Raskid",
+          "paragraphs": [
+            "Svaka stranka može raskinuti posudbu uz obavijest druge stranke u razumnom roku. Po raskidu posudoprimac vraća stan u dogovorenom stanju."
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": [
+    { "key": "propertyLabel", "label": "Adresa objekta", "type": "string", "required": true },
+    { "key": "startsAt", "label": "Datum početka", "type": "date" },
+    { "key": "endsAt", "label": "Datum isteka", "type": "date" },
+    { "key": "conditions", "label": "Uvjeti posudbe", "type": "text" },
+    { "key": "utilitiesNote", "label": "Režije", "type": "text" }
+  ],
+  "signatureBlocks": [
+    { "id": "posuditelj", "label": "Potpis posuditelja" },
+    { "id": "posudoprimac", "label": "Potpis posudoprimca" }
+  ]
+}
